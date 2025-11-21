@@ -14,7 +14,7 @@ clipit &		# clipboard manager
 feh --bg-fill --randomize ~/.local/share/wallpapers/*	# set bg
 ~/.config/chadwm/scripts/bar.sh &
 
-autostart="picom mpd dunst unclutter pipewire remapd"
+autostart="picom mpd dunst unclutter remapd"
 
 for program in $autostart; do
 	pidof -sx "$program" || "$program" &

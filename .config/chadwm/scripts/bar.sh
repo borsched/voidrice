@@ -17,9 +17,9 @@ cpu() {
 
 battery() {
   printf "^b$black^  " # adds spaces in the front so the battery icon doesn't get covered
-  get_capacity="$(cat /sys/class/power_supply/BAT0/capacity)"
+  get_capacity="$(cat /sys/class/power_supply/BAT1/capacity)"
 
-	case "$(cat /sys/class/power_supply/BAT0/status 2>/dev/null)" in
+	case "$(cat /sys/class/power_supply/BAT1/status 2>/dev/null)" in
 	Discharging) printf "^c$blue^   $get_capacity" ;;
 	Charging) printf "^c$blue^ 󱐋  $get_capacity" ;;
 	Full) printf "^c$blue^   $get_capacity" ;;
